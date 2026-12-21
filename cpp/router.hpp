@@ -10,7 +10,7 @@ inline unsigned char lower_ascii(unsigned char c) { return c >= 'A' && c <= 'Z' 
 inline std::size_t occurrences(const std::string& haystack, const std::string& needle) {
  if (needle.empty()) throw std::invalid_argument("empty keyword");
  std::size_t count=0, pos=0;
- while ((pos=haystack.find(needle,pos)) != std::string::npos) { ++count; ++pos; }
+ while ((pos=haystack.find(needle,pos)) != std::string::npos) { ++count; pos += needle.size(); }
  return count;
 }
 inline std::string fold_ascii(const std::string& s) { std::string r=s; for (std::size_t i=0;i<r.size();++i) r[i]=static_cast<char>(lower_ascii(static_cast<unsigned char>(r[i]))); return r; }
