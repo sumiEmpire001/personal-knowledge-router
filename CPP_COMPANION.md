@@ -1,0 +1,2 @@
+## C++ companion
+The C++11 router ranks categories by case-insensitive keyword occurrence count, preserving rule order on ties. ASCII-only case folding is intentional; Python Unicode casefold is broader. Empty category names and keywords are rejected. C++ accepts in-memory strings; Python retains JSON parsing, CLI and persistence. Host tests use CMake/CTest. This is not a microcontroller firmware target.
